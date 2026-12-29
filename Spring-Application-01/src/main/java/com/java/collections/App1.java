@@ -1,0 +1,17 @@
+package com.java.collections;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+public class App1 {
+	
+	public static void main(String[] args) {
+		
+		ApplicationContext context=new ClassPathXmlApplicationContext("spring2.xml");
+		
+		Product product=(Product)context.getBean("product");
+		
+		System.out.println(product);
+	}
+
+}

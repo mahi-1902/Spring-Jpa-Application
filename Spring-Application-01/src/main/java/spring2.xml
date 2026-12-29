@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+         http://www.springframework.org/schema/beans
+         http://www.springframework.org/schema/beans/spring-beans.xsd">
+         
+        <bean class="com.java.collections.Product" id="product" >
+        
+      
+        
+        <property name="city">
+        
+        <list>
+        <value>hyd</value>
+        <value>vizag</value>
+        <value>sr nagar</value>
+        <value>pedamajjipalem</value>
+        </list>
+        </property>
+        
+     
+     <property name="mobile">
+     
+     <set>
+     
+     <value>realme</value>
+          <value>onepluse</value>
+               <value>iphone</value>
+                              <value>moto</value>
+               
+     </set>
+     
+     
+     </property>
+        
+        
+        <property name="cost_product">
+        
+        <map>
+        
+        <entry key="18000" value="laptop"/>
+        
+        
+         <entry key="5000" value="hardset"/>
+          <entry key="1400" value="table"/>
+          
+        
+
+        
+        </map>
+        
+        </property>
+        
+        </bean>
+        
+        
+
+
+         </beans>
+         
+         
+         
+         
